@@ -2,6 +2,13 @@
 title: Prezentácia 1
 ---
 
+- Spolu 40% známky.
+- Prezentácie odovzdať aspoň hodinu vopred do [Vektoru](https://vektor.fmph.uniba.sk/courses/2026-2027-zima/dav-diplomovy-seminar/assignments/328/).
+- Prezentácia 6 minút + ďalších 3 minút diskúsia
+- Ciele sú dva:
+  - uviesť do problematiky práce
+  - ukázať (aspoň príbližne) ako vyzerá kvantifikácia úspešnosti projektu
+
 [//]: # (Spolu 40% známky. Prezentácie odovzdať aspoň hodinu vopred)
 
 [//]: # (prostredníctvom systému [Moodle]&#40;https://moodle.uniba.sk/mod/assign/view.php?id=94795&#41;.)
